@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model Bill</title>
+<meta name="description" content="Prices one AI job on every scored model, using live prices.">
+<meta name="author" content="Rob Betz">
+<link rel="canonical" href="https://rbbtz.github.io/model-bill/">
+<meta property="og:type" content="website"><meta property="og:title" content="Model Bill"><meta property="og:description" content="Prices one AI job on every scored model, using live prices."><meta property="og:url" content="https://rbbtz.github.io/model-bill/"><meta property="og:image" content="https://rbbtz.github.io/model-bill/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23f48067'/%3E%3Ccircle cx='50' cy='50' r='20' fill='%23253122'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="src/font.woff2">
+<link rel="stylesheet" href="src/system.css">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main>
+<div class="stage">
+<header class="bar"><p>Model Bill</p><a href="https://rbbtz.github.io/">Rob Betz</a></header>
+<section class="hero"><h1 id="headline" aria-live="polite"></h1><p class="lede" id="lede">Describe the job. Every dot is a model that could do it. <span id="when"></span></p>
+<div class="bench"><form id="form" class="dials"></form><figure class="chart"><svg id="chart" role="group"></svg></figure></div>
+</section>
+</div>
+<section class="panel picks"><h2>Nothing beats these on both price and score</h2><p class="note" id="picksay"></p><ol id="picks"></ol><p class="row"><button class="btn" id="copy">Copy as a table</button></p></section><section class="panel facts" aria-label="About this tool"><div><h2 class="mid">How it works</h2><ul><li>Your words become tokens at about three words to four tokens.</li><li>Text that repeats in every request is charged at the lower cache price, when a model has one.</li><li>Each bill covers an average month of 30.4 days.</li></ul></div><div><h2 class="mid">What it cannot tell you</h2><ul><li>How well a model does your job. The score is an average across many tests, so try two or three on your own work.</li><li>Discounts, taxes, retries or failed calls.</li><li>The exact bill. Models count tokens differently, and long thinking adds more.</li></ul></div><div><h2 class="mid">Where the data comes from</h2><ul><li>Live prices from <a href="https://openrouter.ai/models">OpenRouter</a>.</li><li>Scores from <a href="https://artificialanalysis.ai">Artificial Analysis</a>, as OpenRouter lists them. Models without a score are left out.</li></ul></div></section>
+</main>
+<footer><p>By <a href="https://github.com/rbbtz">Rob Betz</a></p><p><a href="https://github.com/rbbtz/model-bill">See the code</a></p><p><a href="https://rbbtz.github.io/#all">All thirty projects</a></p></footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
